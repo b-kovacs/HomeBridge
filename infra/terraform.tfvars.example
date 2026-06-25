@@ -1,0 +1,19 @@
+# Copy to terraform.tfvars and fill in. (terraform.tfvars is git-ignored.)
+
+subscription_id = "00000000-0000-0000-0000-000000000000"
+
+# Region must have your chosen Foundry model available.
+location = "swedencentral"
+
+prefix      = "reloc"
+environment = "demo"
+
+# Foundry chat model used by all capability agents (gpt-5-mini, GlobalStandard).
+model_name     = "gpt-5-mini"
+model_version  = "2025-08-07"
+model_capacity = 50
+
+tags = {
+  project = "relocation-agent"
+  owner   = "hackathon-team"
+}
