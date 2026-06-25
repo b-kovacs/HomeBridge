@@ -1,0 +1,20 @@
+{
+  "name": "relocation-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dev orchestration for the Relocation Agent (Azurite + Functions + Static Web Apps).",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "concurrently -k -n azurite,api,web -c blue,green,magenta \"npm:dev:azurite\" \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:azurite": "azurite --silent --location ./.azurite",
+    "dev:api": "wait-on tcp:10000 && node scripts/dev-api.mjs",
+    "dev:web": "wait-on tcp:7071 && swa start frontend --api-devserver-url http://localhost:7071"
+  },
+  "devDependencies": {
+    "@azure/static-web-apps-cli": "^2.0.2",
+    "azure-functions-core-tools": "^4.0.0",
+    "azurite": "^3.35.0",
+    "concurrently": "^9.1.2",
+    "wait-on": "^8.0.4"
+  }
+}
