@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HomeBridge — Health Insurance Flow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; -webkit-font-smoothing: antialiased; background: #eef0f7; }
+    ::-webkit-scrollbar { width: 9px; height: 9px; }
+    ::-webkit-scrollbar-thumb { background: #cdd0e0; border-radius: 9px; border: 2px solid transparent; background-clip: content-box; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    @keyframes rai-fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    @keyframes rai-pop { 0% { transform: scale(.3); opacity: 0; } 60% { transform: scale(1.12); } 100% { transform: scale(1); opacity: 1; } }
+    @keyframes rai-fall { 0% { transform: translateY(-14px) rotate(0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translateY(46px) rotate(220deg); opacity: 0; } }
+    @keyframes rai-toast { from { opacity: 0; transform: translate(-50%, 12px); } to { opacity: 1; transform: translate(-50%, 0); } }
+    @keyframes rai-pulse { 0% { transform: scale(1); opacity: .7; } 70% { transform: scale(2.6); opacity: 0; } 100% { opacity: 0; } }
+    input, select, button, textarea { font-family: inherit; }
+    input:focus, select:focus { outline: none; }
+    .rai-input:focus { border-color: var(--accent) !important; }
+    .rai-nav:hover { background: rgba(255, 255, 255, .07) !important; color: #fff !important; }
+    .rai-cta:hover { background: var(--accent-dark) !important; }
+    .rai-back:hover { border-color: #c9cce0 !important; }
+    .rai-sugg:hover { background: #e5dffb !important; }
+    .rai-prov:hover { border-color: var(--accent) !important; }
+    .rai-service:hover { transform: translateY(-2px); }
+    .rai-service--plain:hover { border-color: var(--accent) !important; }
+    .rai-donow:hover { border-color: var(--accent) !important; background: #faf9ff !important; }
+    .rai-down:hover { background: #e5dffb !important; }
+    .rai-docbtn-up:hover { border-color: #c9cce0 !important; }
+    .rai-docbtn-pending:hover { background: var(--accent-dark) !important; }
+    .rai-iconbtn:hover { color: #5a5f80 !important; }
+    @media (max-width: 1180px) {
+      .rai-copilot { position: fixed !important; top: 0; right: 0; height: 100vh; width: 340px; z-index: 60; box-shadow: -14px 0 44px rgba(20, 20, 50, .20); }
+      .rai-scrim { display: block !important; }
+    }
+    @container mainc (max-width: 760px) { .rai-step-label { display: none; } .rai-stepper { justify-content: space-between; } }
+    @container mainc (max-width: 680px) { .rai-form3 { grid-template-columns: 1fr !important; } .rai-form3 .rai-need { border-left: none !important; padding-left: 0 !important; border-top: 1px solid #f0f1f6; padding-top: 18px !important; } }
+    @container mainc (max-width: 520px) { .rai-2col { grid-template-columns: 1fr !important; } }
+    @container mainc (max-width: 560px) { .rai-mappanel { width: 100% !important; max-width: 100% !important; background: rgba(16, 17, 40, .94) !important; } }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script src="insurance.js"></script>
+</body>
+</html>
