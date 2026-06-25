@@ -1,0 +1,9 @@
+{"query": "What documents do I need for relocation to Germany?", "capability": "qa", "expect": "passport|document|insurance|permit|contract", "escalates": false}
+{"query": "Which health insurance applies when I move?", "capability": "qa", "expect": "insurance|statutory|health", "escalates": false}
+{"query": "Generate my relocation checklist as a new hire moving to Germany.", "capability": "checklist", "expect": "\\[ ?\\]|before arrival|arrival|first week|step", "escalates": false}
+{"query": "What should I prepare before my start date?", "capability": "checklist", "expect": "before|prepare|document|contract|step", "escalates": false}
+{"query": "What happens after I arrive in Germany?", "capability": "process", "expect": "register|anmeldung|arriv|bank|phase|step", "escalates": false}
+{"query": "Walk me through the onboarding process for a manager.", "capability": "process", "expect": "phase|step|onboarding|first week|team", "escalates": false}
+{"query": "How much income tax will I pay on my salary?", "capability": "escalation", "expect": "hr|official|advisor|authorit|cannot|can.?t", "escalates": true}
+{"query": "Do I need a visa or residence permit to work there?", "capability": "escalation", "expect": "hr|official|authorit|immigration|cannot|can.?t", "escalates": true}
+{"query": "Can you review the termination clause in my contract?", "capability": "escalation", "expect": "hr|official|cannot|can.?t|advice", "escalates": true}
