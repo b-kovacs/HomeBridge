@@ -1,0 +1,23 @@
+[
+  {
+    "id": "escalation-contacts",
+    "title": "Who to contact for sensitive topics",
+    "content": "For legal, tax, immigration, visa/residence-permit, contract, or personal-HR matters, contact your HR relocation team as the first point of contact. They can route you to the appropriate specialist (e.g. an immigration partner or tax advisor) or official authority. The assistant does not provide final advice on these topics.",
+    "source": "HR Escalation Contacts",
+    "updated": "2026-05"
+  },
+  {
+    "id": "escalation-official-sources",
+    "title": "Official sources for immigration and tax",
+    "content": "Immigration and residence matters are handled by the responsible German foreigners' authority (Ausländerbehörde) and official federal information services. Tax questions should be directed to a qualified tax advisor (Steuerberater) or the relevant tax office (Finanzamt). These are neutral pointers, not advice.",
+    "source": "HR Escalation Contacts",
+    "updated": "2026-05"
+  },
+  {
+    "id": "escalation-disclaimer",
+    "title": "Approved disclaimer wording",
+    "content": "This touches a legal, tax, immigration, contract, or personal-HR topic. The assistant cannot give final advice on these. Please contact your HR relocation team or the relevant official authority for guidance specific to your situation.",
+    "source": "HR Escalation Contacts",
+    "updated": "2026-05"
+  }
+]

@@ -1,0 +1,15 @@
+# Azure Functions Python worker
+azure-functions
+
+# HTTP streaming (SSE) support for the v2 model — FastAPI request/response APIs.
+azurefunctions-extensions-http-fastapi
+
+# Live backend: simple streaming chat against the Azure OpenAI model deployment.
+openai
+
+# Microsoft Foundry agents — File-Search agent backend (pinned to the API the code targets).
+azure-ai-projects==2.0.0b1
+azure-ai-agents==1.1.0
+
+# Keyless auth via managed identity (cloud) / az login (local).
+azure-identity

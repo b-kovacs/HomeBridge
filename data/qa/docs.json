@@ -1,0 +1,93 @@
+[
+  {
+    "id": "gkv-contributions-costs",
+    "title": "Health insurance (GKV): Contributions & costs",
+    "content": "How high is the additional contribution rate (Zusatzbeitrag) at this health insurer, and which of the listed funds is the cheapest overall? All statutory funds charge the same general rate of 14.6% of gross salary (split 50/50 with your employer) plus an individual additional contribution (Zusatzbeitrag) — on average about 2.5% in 2025, varying by fund. Cheaper funds simply have a lower additional contribution.",
+    "source": "GKV Questions — Relocation Bot",
+    "updated": "2025"
+  },
+  {
+    "id": "gkv-extra-benefits",
+    "title": "Health insurance (GKV): Extra benefits",
+    "content": "What extra benefits does this fund offer beyond the legal standard (e.g. professional teeth cleaning, osteopathy, travel vaccinations, alternative treatments)? By law about 95% of benefits are identical across all funds. They differ in voluntary extras such as subsidies for professional teeth cleaning, osteopathy, additional vaccinations, naturopathic treatments and expanded screenings.",
+    "source": "GKV Questions — Relocation Bot",
+    "updated": "2025"
+  },
+  {
+    "id": "gkv-bonus-programmes-rewards",
+    "title": "Health insurance (GKV): Bonus programmes & rewards",
+    "content": "What bonus programmes and rewards are available, and how much money or which perks can I get per year? Most funds run a bonus programme that rewards preventive check-ups, vaccinations, sport or non-smoking with cash or vouchers — often up to a few hundred euros per year. Rules and amounts differ by fund.",
+    "source": "GKV Questions — Relocation Bot",
+    "updated": "2025"
+  },
+  {
+    "id": "gkv-registering-as-a-newcomer",
+    "title": "Health insurance (GKV): Registering as a newcomer",
+    "content": "As someone who has just moved to Germany, how do I register with a statutory health insurer and which documents do I need? Pick a fund and submit a membership application; if you're employed, your employer registers you and contributions are deducted automatically. You'll typically need your passport/ID, city registration (Anmeldung), tax ID and — if applicable — your residence/work permit. Employees earning below the threshold are automatically in the GKV.",
+    "source": "GKV Questions — Relocation Bot",
+    "updated": "2025"
+  },
+  {
+    "id": "gkv-gkv-vs-private-pkv",
+    "title": "Health insurance (GKV): GKV vs. private (PKV)",
+    "content": "In my situation, am I required to be in the statutory system (GKV), or can/should I take out private health insurance (PKV)? Employees earning below the compulsory-insurance threshold (about €73,800/year in 2025) must be in the GKV. Above that, or if you're self-employed or a civil servant, you may choose private insurance (PKV). GKV contributions are income-based and include free family coverage; PKV premiums depend on age and health. Most newcomers and employees start in the GKV.",
+    "source": "GKV Questions — Relocation Bot",
+    "updated": "2025"
+  },
+  {
+    "id": "gkv-family-coverage",
+    "title": "Health insurance (GKV): Family coverage",
+    "content": "Can my partner and children be covered for free under family insurance, and what are the conditions? Your spouse and children can usually be co-insured at no extra cost under family insurance if their own monthly income stays below the limit (about €505/month in 2025, or €538 for a mini-job). Children are typically covered up to age 18, or up to 25 while in education.",
+    "source": "GKV Questions — Relocation Bot",
+    "updated": "2025"
+  },
+  {
+    "id": "gkv-switching-cancellation",
+    "title": "Health insurance (GKV): Switching & cancellation",
+    "content": "How do I switch to this health insurer, and what notice or minimum-membership periods apply with my current fund? You can switch funds after a minimum 12-month membership, giving two months' notice — your new fund usually handles the cancellation for you. If your current fund raises its additional contribution, you get a special right to switch immediately. New employees can choose any fund freely.",
+    "source": "GKV Questions — Relocation Bot",
+    "updated": "2025"
+  },
+  {
+    "id": "gkv-english-language-service",
+    "title": "Health insurance (GKV): English-language service",
+    "content": "Does this health insurer offer advice, an app and key documents in English? This varies by fund. Some larger funds offer English-language hotlines, apps and key documents, which is especially helpful for newcomers; others operate mainly in German.",
+    "source": "GKV Questions — Relocation Bot",
+    "updated": "2025"
+  },
+  {
+    "id": "gkv-availability-support",
+    "title": "Health insurance (GKV): Availability & support",
+    "content": "How easy is it to reach customer service, is there an app or online office, and is there a branch near me? Most funds offer a mobile app and online office for claims, sick notes and messages, plus phone and email support; some also have local branches. Branch coverage and service hours differ by fund.",
+    "source": "GKV Questions — Relocation Bot",
+    "updated": "2025"
+  },
+  {
+    "id": "gkv-doctor-appointment-help",
+    "title": "Health insurance (GKV): Doctor & appointment help",
+    "content": "Does the fund help me find doctors and specialists and book appointments quickly? You can visit any doctor who accepts statutory insurance. The nationwide service number 116117 helps find appointments, and many funds offer their own doctor-search or appointment-booking service.",
+    "source": "GKV Questions — Relocation Bot",
+    "updated": "2025"
+  },
+  {
+    "id": "gkv-employment-situation",
+    "title": "Health insurance (GKV): Employment situation",
+    "content": "Which health insurer best fits my situation as an employee, student, working student or self-employed person? Employees are enrolled automatically; students have low student tariffs; working students pay reduced contributions; self-employed people can join voluntarily with income-based contributions. Since core benefits are nearly identical, the best fund depends on the extras and service you value.",
+    "source": "GKV Questions — Relocation Bot",
+    "updated": "2025"
+  },
+  {
+    "id": "gkv-start-of-coverage",
+    "title": "Health insurance (GKV): Start of coverage",
+    "content": "From when am I covered after registering, and when and how do I receive my electronic health card? Coverage normally begins on your membership/employment start date, so you're protected from day one. Your electronic health card (eGK) is sent by post, usually within about one to two weeks; until it arrives you can get a temporary certificate of coverage.",
+    "source": "GKV Questions — Relocation Bot",
+    "updated": "2025"
+  },
+  {
+    "id": "gkv-note",
+    "title": "Health insurance (GKV): reference note",
+    "content": "Note: monetary figures are 2025 reference values and change yearly; fund-specific details in [brackets] are pulled live per selected insurer.",
+    "source": "GKV Questions — Relocation Bot",
+    "updated": "2025"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "checklist-new-hire",
+    "title": "New-hire relocation checklist (Germany)",
+    "content": "Before arrival: sign employment contract (internal); gather passport and documents (external); arrange temporary accommodation (external); plan travel (external). On/after arrival: register address / Anmeldung (external); open bank account (external); confirm health insurance (internal/HR). First weeks: complete IT and workplace onboarding (internal); meet onboarding buddy (internal); set up payroll with tax ID (internal).",
+    "source": "HR Onboarding Guide",
+    "updated": "2026-05"
+  },
+  {
+    "id": "checklist-internal-transfer",
+    "title": "Internal-transfer relocation checklist (Germany)",
+    "content": "Before arrival: confirm transfer agreement and start date (internal); verify continued work authorization (external/HR); arrange housing (external). On/after arrival: update address registration (external); update payroll and banking details (internal). First weeks: transfer IT accounts and access to the German entity (internal); meet the new team (internal).",
+    "source": "Germany Relocation Process Overview",
+    "updated": "2026-04"
+  },
+  {
+    "id": "checklist-external-candidate",
+    "title": "External-candidate relocation checklist (Germany)",
+    "content": "Before arrival: accept offer and complete pre-employment steps (internal); prepare identity and qualification documents (external); begin any required visa/permit process via official channels (external). On/after arrival: register address (external); open bank account (external). First weeks: complete onboarding and payroll setup (internal).",
+    "source": "HR Onboarding Guide",
+    "updated": "2026-05"
+  }
+]
